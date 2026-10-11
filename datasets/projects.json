@@ -11,6 +11,10 @@
         {
             "title": "Chrome",
             "url": "https://chromewebstore.google.com/search/paulster?hl=en&authuser=0"
+        },
+        {
+            "title": "GitHub Repos",
+            "url": "https://github.com/stars/paulsterdev/lists/season-themes"
         }
         ],
         "stack": ["VS Code", "Canva","ChatGPT (Research)"],
@@ -37,6 +41,10 @@
         {
             "title": "Firefox",
             "url": "https://addons.mozilla.org/en-US/firefox/addon/bmsaver/"
+        },
+        {
+            "title": "GitHub Repos",
+            "url": "https://github.com/stars/paulsterdev/lists/bmsaver"
         }
         ],
         "stack": ["VS Code", "Figma","Canva"],
