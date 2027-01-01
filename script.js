@@ -131,7 +131,10 @@ if (document.getElementById("project-card-container"))
                 let currentSlide = 0;
                 const slideCount = slideContainers.length;
 
-                nextButton.addEventListener("click", () => {
+                if (project.images.length > 1)
+                {
+                    console.log("ADDING LISTENER");
+                    nextButton.addEventListener("click", () => {
 
                     currentSlide++;
 
@@ -146,6 +149,7 @@ if (document.getElementById("project-card-container"))
                 });
                 
                 previousButton.addEventListener("click", () => {track.scrollBy({left: -track.clientWidth, behavior: "smooth"})});
+                }
 
                 });
             });
