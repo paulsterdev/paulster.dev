@@ -51,5 +51,20 @@
         "images": 
         ["/assets/projects/bmsaver/BMSaver-main.png"],
         "tags": ["code","design"]
+    },
+    {
+        "name": "Better Weather Graphic",
+        "description": "A design system proposal for weather forecast graphics.",
+        "links": 
+        [
+        {
+            "title": "Link",
+            "url": "https://x.com/paulsterdev/status/2138737910178267148?Dk=sbQNG1vkpP8aB8JkHqw&s=20"
+        }
+        ],
+        "stack": ["Figma (icons by TwinkleFork", "Canva"],
+        "images": 
+        ["/assets/projects/betterweather/better-weather-promo.png"],
+        "tags": ["design"]
     }
 ]
